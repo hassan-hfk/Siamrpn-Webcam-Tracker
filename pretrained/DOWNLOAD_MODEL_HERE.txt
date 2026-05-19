@@ -1,0 +1,2 @@
+Download model.pth from Google Drive and place it here:
+https://drive.google.com/open?id=1P0nshF9OjEJwuY9bScuLhPyA2CXSNB5f

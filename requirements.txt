@@ -1,0 +1,4 @@
+torch>=1.7.0
+opencv-python>=4.5.0
+numpy>=1.19.0
+shapely>=1.6.4

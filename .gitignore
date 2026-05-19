@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Model weights (download separately — see README)
+pretrained/*.pth
+pretrained/*.pt
+pretrained/*.model
+
+# Video files
+*.mp4
+*.avi
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
